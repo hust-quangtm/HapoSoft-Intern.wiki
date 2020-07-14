@@ -1,0 +1,5 @@
+![Bài 1](https://user-images.githubusercontent.com/68210682/87408407-9d961080-c5ed-11ea-967e-d338dadfba5a.png)
+![Bài 2](https://user-images.githubusercontent.com/68210682/87408414-a1299780-c5ed-11ea-92bc-8218c0ca14f6.png)
+![Bài 3](https://user-images.githubusercontent.com/68210682/87408417-a2f35b00-c5ed-11ea-939a-2d0bce0ec7ab.png)
+![Bài 4](https://user-images.githubusercontent.com/68210682/87408422-a4248800-c5ed-11ea-85af-37b655cdd2e9.png)
+![Bài 5](https://user-images.githubusercontent.com/68210682/87408427-a4bd1e80-c5ed-11ea-954a-f47de8dad9e3.png)
