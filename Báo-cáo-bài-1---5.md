@@ -11,6 +11,7 @@ Báo cáo bài 3
 ***
 
 ![Bài 4](https://user-images.githubusercontent.com/68210682/87408422-a4248800-c5ed-11ea-85af-37b655cdd2e9.png)
+
 Báo cáo bài 4
 ***
 
