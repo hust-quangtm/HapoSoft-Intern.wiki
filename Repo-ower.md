@@ -1,1 +1,3 @@
 ![Báo cáo bài 6](https://user-images.githubusercontent.com/68210682/87414983-bbb43e80-c5f6-11ea-8ebd-2ea7982be916.png)...
+
+![Comment](https://user-images.githubusercontent.com/68210682/87492959-ec878880-c675-11ea-9b13-64dfca95b653.png)
